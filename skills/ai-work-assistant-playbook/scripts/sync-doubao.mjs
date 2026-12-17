@@ -36,7 +36,7 @@ const API = `https://api.github.com/repos/${REPO}`;
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SKILL_ROOT = resolve(HERE, '..');
 const REF_DIR = join(SKILL_ROOT, 'doubao');
-const OUT_DIR = join(REF_DIR, 'chapters');
+const OUT_DIR = REF_DIR;
 const STATE = join(REF_DIR, '.source.json');
 
 const args = process.argv.slice(2);
@@ -153,7 +153,7 @@ function buildPlan(docs) {
 function headerFor(doc, commit) {
   const online = `${SITE}/#/p/${String(doc.nodeToken).replace(/^doc-/, '')}`;
   return (
-    `<!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->\n\n` +
+    `<!-- 由 scripts/sync-doubao.mjs 自动生成，请勿手改；改上游或改脚本。 -->\n\n` +
     `> 在线: [${doc.title}](${online}) · 上游: [\`${CONTENT_PATH}\`](https://github.com/${REPO}/blob/${REF}/${CONTENT_PATH}) · 同步自 \`${commit.slice(0, 8)}\`\n\n`
   );
 }
@@ -177,7 +177,7 @@ function buildIndex(docs, plan, commit) {
   const lines = [
     '# 章节索引',
     '',
-    `> 由 \`scripts/sync.mjs\` 生成 · 上游 \`${REPO}@${commit.slice(0, 8)}\` · 共 ${plan.length} 篇`,
+    `> 由 \`scripts/sync-doubao.mjs\` 生成 · 上游 \`${REPO}@${commit.slice(0, 8)}\` · 共 ${plan.length} 篇`,
     '',
     '回答前先读这里，再按 SKILL.md 的路由表读**一到两章**，不要一次读多章。',
     '',

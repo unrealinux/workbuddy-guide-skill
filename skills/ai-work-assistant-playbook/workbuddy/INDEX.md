@@ -1,6 +1,6 @@
 # 章节索引
 
-> 由 `scripts/sync.mjs` 生成 · 上游 `AlephAITech/WorkBuddyGuide@e510a2c8` · 共 49 篇
+> 由 `scripts/sync.mjs` 生成 · 上游 `AlephAITech/WorkBuddyGuide@b55ef40a` · 共 49 篇
 
 先读这里的表，再决定读哪一章。不要一次读多章。
 

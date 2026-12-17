@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [分类太细反而难找！我用豆包+飞书知识库把541个GPT提示词案例重新归了类](https://doubaowork.homes/#/p/36f96fc994f5c8ee) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [分类太细反而难找！我用豆包+飞书知识库把541个GPT提示词案例重新归了类](https://doubaowork.homes/#/p/36f96fc994f5c8ee) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 分类太细反而难找！我用豆包+飞书知识库把541个GPT提示词案例重新归了类
 

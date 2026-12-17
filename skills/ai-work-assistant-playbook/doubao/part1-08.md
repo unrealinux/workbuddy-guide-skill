@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [怎么用手机操控电脑端豆包工作](https://doubaowork.homes/#/p/73a0ca14a83ded1c) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [怎么用手机操控电脑端豆包工作](https://doubaowork.homes/#/p/73a0ca14a83ded1c) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 怎么用手机操控电脑端豆包工作
 

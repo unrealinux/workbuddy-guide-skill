@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 # 第二篇 案例篇：从一项任务到一支 AI 团队
 

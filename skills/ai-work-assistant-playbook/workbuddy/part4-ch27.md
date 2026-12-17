@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/bluebook/第四篇 岗位与行业落地/第 27 章 行业路线图：从通用能力到行业工作流/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E5%9B%9B%E7%AF%87%20%E5%B2%97%E4%BD%8D%E4%B8%8E%E8%A1%8C%E4%B8%9A%E8%90%BD%E5%9C%B0/%E7%AC%AC%2027%20%E7%AB%A0%20%E8%A1%8C%E4%B8%9A%E8%B7%AF%E7%BA%BF%E5%9B%BE%EF%BC%9A%E4%BB%8E%E9%80%9A%E7%94%A8%E8%83%BD%E5%8A%9B%E5%88%B0%E8%A1%8C%E4%B8%9A%E5%B7%A5%E4%BD%9C%E6%B5%81/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/bluebook/第四篇 岗位与行业落地/第 27 章 行业路线图：从通用能力到行业工作流/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E5%9B%9B%E7%AF%87%20%E5%B2%97%E4%BD%8D%E4%B8%8E%E8%A1%8C%E4%B8%9A%E8%90%BD%E5%9C%B0/%E7%AC%AC%2027%20%E7%AB%A0%20%E8%A1%8C%E4%B8%9A%E8%B7%AF%E7%BA%BF%E5%9B%BE%EF%BC%9A%E4%BB%8E%E9%80%9A%E7%94%A8%E8%83%BD%E5%8A%9B%E5%88%B0%E8%A1%8C%E4%B8%9A%E5%B7%A5%E4%BD%9C%E6%B5%81/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 # 第 28 章 行业路线图：从通用能力到行业工作流
 

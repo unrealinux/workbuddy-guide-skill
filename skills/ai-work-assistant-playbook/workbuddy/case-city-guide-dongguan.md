@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/cases/submissions/city-guide-dongguan/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/city-guide-dongguan/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/cases/submissions/city-guide-dongguan/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/city-guide-dongguan/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 title: 朝霞带你游东莞：一句话生成一座城市的数据驱动名片
@@ -101,15 +101,15 @@ tags:
 - **城市气质**：藏茶之都、篮球之城、潮玩之都等 6 张带线性图标的气质卡
 - **大学资源**：10 所高校卡片
 
-![WorkBuddy 执行效果——首屏](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/city-guide-dongguan/assets/hero.png)
+![WorkBuddy 执行效果——首屏](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/city-guide-dongguan/assets/hero.png)
 
-![WorkBuddy 执行效果——千年脉络](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/city-guide-dongguan/assets/timeline.png)
+![WorkBuddy 执行效果——千年脉络](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/city-guide-dongguan/assets/timeline.png)
 
-![WorkBuddy 执行效果——湾区区位](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/city-guide-dongguan/assets/location.png)
+![WorkBuddy 执行效果——湾区区位](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/city-guide-dongguan/assets/location.png)
 
-![WorkBuddy 执行效果——城市气质](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/city-guide-dongguan/assets/vibe.png)
+![WorkBuddy 执行效果——城市气质](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/city-guide-dongguan/assets/vibe.png)
 
-![WorkBuddy 执行效果——大学资源](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/city-guide-dongguan/assets/campus.png)
+![WorkBuddy 执行效果——大学资源](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/city-guide-dongguan/assets/campus.png)
 
 ## 验收标准
 

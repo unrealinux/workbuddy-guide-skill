@@ -34,7 +34,7 @@ const API = `https://api.github.com/repos/${REPO}`;
 const HERE = dirname(fileURLToPath(import.meta.url));
 const SKILL_ROOT = resolve(HERE, '..');
 const REF_DIR = join(SKILL_ROOT, 'workbuddy');
-const OUT_DIR = join(REF_DIR, 'chapters');
+const OUT_DIR = REF_DIR;
 const STATE = join(REF_DIR, '.source.json');
 const TREE_CACHE = join(REF_DIR, '.tree.json');
 
@@ -369,7 +369,7 @@ async function main() {
   // 清掉上次生成但这次不存在的文件
   const keep = new Set(plan.map((p) => p.file));
   for (const f of await readdir(OUT_DIR)) {
-    if (f.endsWith('.md') && !keep.has(f)) { await rm(join(OUT_DIR, f)); console.log('  - 删除', f); }
+    if (f.endsWith('.md') && !keep.has(f) && f !== 'INDEX.md' && f !== 'playbook-guide-site.md') { await rm(join(OUT_DIR, f)); console.log('  - 删除', f); }
   }
 
   let written = 0, skipped = 0;
@@ -396,7 +396,7 @@ async function main() {
     console.log('  + 写入', item.file, `(${Math.round(item.bytes / 1024)} KB)`);
   }
 
-  await writeFile(join(OUT_DIR, '..', 'INDEX.md'), buildIndex(plan, commit), 'utf8');
+  await writeFile(join(REF_DIR, 'INDEX.md'), buildIndex(plan, commit), 'utf8');
   if (apiOk) {
     await writeFile(TREE_CACHE, JSON.stringify({ treeSha, savedAt: new Date().toISOString(), blobs: sel.map((b) => ({ type: 'blob', path: b.path, size: b.size })) }, null, 2) + '\n', 'utf8');
   }

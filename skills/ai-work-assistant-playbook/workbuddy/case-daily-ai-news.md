@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/cases/submissions/daily-ai-news/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/daily-ai-news/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/cases/submissions/daily-ai-news/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/daily-ai-news/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 title: 【示例】用 WorkBuddy 自动整理每日 AI 资讯
@@ -69,7 +69,7 @@ AIHot 来自外部地址。安装前应查看来源域名和 Skill 内容，并�
 
 WorkBuddy 会先获取 Skill 内容，并调用 Skill 安全检查流程。确认来源、权限和将要执行的内容没有异常后，再继续安装。
 
-![WorkBuddy 获取 AIHot Skill 并执行安全检查](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/daily-ai-news/assets/aihot-install.png)
+![WorkBuddy 获取 AIHot Skill 并执行安全检查](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/daily-ai-news/assets/aihot-install.png)
 
 安装完成后，可以继续问：
 
@@ -102,7 +102,7 @@ WorkBuddy 会先获取 Skill 内容，并调用 Skill 安全检查流程。确�
 
 实际运行后，WorkBuddy 返回了最近 7 天的 OpenAI 相关内容，并为每条资讯保留标题、时间、摘要和 AIHot 原始链接：
 
-![AIHot 查询最近 7 天 OpenAI 动态的结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/daily-ai-news/assets/aihot-openai-result.png)
+![AIHot 查询最近 7 天 OpenAI 动态的结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/daily-ai-news/assets/aihot-openai-result.png)
 
 ## 任务二：生成今日 AI 大模型热点总结
 
@@ -121,7 +121,7 @@ WorkBuddy 会先获取 Skill 内容，并调用 Skill 安全检查流程。确�
 
 实际结果按照热点和大模型方向进行了整理，保留了具体来源链接，并给出一句话结论：
 
-![AIHot 生成今日 AI 大模型热点总结](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/daily-ai-news/assets/aihot-daily-report.png)
+![AIHot 生成今日 AI 大模型热点总结](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/daily-ai-news/assets/aihot-daily-report.png)
 
 ## 怎样把任务描述写得更好
 

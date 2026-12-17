@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/cases/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/cases/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 title: WorkBuddy 社区案例集

@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/cases/submissions/jz-2025-showreel/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/jz-2025-showreel/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/cases/submissions/jz-2025-showreel/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/jz-2025-showreel/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 title: 用 WorkBuddy 生成一个 GSAP 粒子球体作品集动画网站
@@ -158,11 +158,11 @@ WorkBuddy 自动完成了：
 
 动画效果概述：
 
-![粒子球体形成后的初始画面](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/jz-2025-showreel/assets/showreel-sphere.png)
+![粒子球体形成后的初始画面](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/jz-2025-showreel/assets/showreel-sphere.png)
 
 *300 个粒子聚拢成球体，带坐标轴、大圆参考线和粒子间虚线连接。*
 
-![场景展示效果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/jz-2025-showreel/assets/showreel-scene.png)
+![场景展示效果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/jz-2025-showreel/assets/showreel-scene.png)
 
 *聚焦节点后，标题从节点浮出，Mockup 浏览器窗口沿分支线展开，右上角信息面板实时显示旋转数据。*
 

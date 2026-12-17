@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/cases/submissions/wechat-ima-knowledge/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/wechat-ima-knowledge/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/cases/submissions/wechat-ima-knowledge/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/wechat-ima-knowledge/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 title: 告别微信收藏夹吃灰：用 ima + WorkBuddy 把碎片内容构建成可生长的知识体系
@@ -79,13 +79,13 @@ ima 知识库连接器是 WorkBuddy 与 ima 之间的桥梁——WorkBuddy 可�
 - **图片/截图**：长按图片 → 用小程序打开 → 选择 ima
 
 日积月累，你的 ima 知识库里就有了原始素材。
-![workbuddy添加ima连接器](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/wechat-ima-knowledge/assets/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E4%B8%80%E9%94%AE%E5%AD%98%E5%85%A5ima.jpg)
+![workbuddy添加ima连接器](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/wechat-ima-knowledge/assets/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E4%B8%80%E9%94%AE%E5%AD%98%E5%85%A5ima.jpg)
 
 ### 第二步：在 WorkBuddy 中添加 ima 连接器
 
 在 WorkBuddy 中打开连接器管理面板，搜索并添加「ima 知识库」连接器，完成授权。授权完成后，WorkBuddy 就能读取你的 ima 知识库内容了。
 
-![workbuddy添加ima连接器](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/wechat-ima-knowledge/assets/workbuddy%E6%B7%BB%E5%8A%A0ima%E8%BF%9E%E6%8E%A5%E5%99%A8.png)
+![workbuddy添加ima连接器](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/wechat-ima-knowledge/assets/workbuddy%E6%B7%BB%E5%8A%A0ima%E8%BF%9E%E6%8E%A5%E5%99%A8.png)
 
 
 ### 第三步：用 WorkBuddy 梳理知识体系

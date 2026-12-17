@@ -1,6 +1,6 @@
 # 章节索引
 
-> 由 `scripts/sync-doubao.mjs` 生成 · 上游 `AlephAITech/DoubaoWorkGuide@a7f87fe4` · 共 50 篇
+> 由 `scripts/sync-doubao.mjs` 生成 · 上游 `AlephAITech/DoubaoWorkGuide@af6870fa` · 共 50 篇
 
 回答前先读这里，再按 SKILL.md 的路由表读**一到两章**，不要一次读多章。
 

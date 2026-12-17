@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [什么时候找工作伙伴/小队，什么时候直接开新任务](https://doubaowork.homes/#/p/b9d81e5e6c1cb0f8) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [什么时候找工作伙伴/小队，什么时候直接开新任务](https://doubaowork.homes/#/p/b9d81e5e6c1cb0f8) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 什么时候找工作伙伴/小队，什么时候直接开新任务
 

@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [个人 IP 怎么做GEO体检？](https://doubaowork.homes/#/p/d4282b315df7d883) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [个人 IP 怎么做GEO体检？](https://doubaowork.homes/#/p/d4282b315df7d883) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 个人 IP 怎么做GEO体检？
 

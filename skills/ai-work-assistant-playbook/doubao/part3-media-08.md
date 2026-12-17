@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [爆款公众号文章转短视频](https://doubaowork.homes/#/p/456eff6b144a4a5e) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [爆款公众号文章转短视频](https://doubaowork.homes/#/p/456eff6b144a4a5e) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 爆款公众号文章转短视频
 

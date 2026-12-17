@@ -7,6 +7,15 @@
 - `package.json` → `version`
 - `skills/workbuddy-guide/SKILL.md` → `version`
 
+## 2.0.2 — 2026-12-17
+
+### Changed
+
+- 同步上游 commit 标记到最新：WorkBuddyGuide `b55ef40a`、DoubaoWorkGuide `af6870fa`（两本正文内容均无变化，仅上游社群二维码/站点资源变动；WorkBuddy 的 docs/bluebook 树 sha 逐一比对一致）
+- 修正 `sync.mjs` / `sync-doubao.mjs` 的 `OUT_DIR`：直接写入分册目录，不再生成 `chapters/` 子目录（旧逻辑重新同步会破坏两级目录限制）
+- `sync-doubao.mjs` 生成的 `INDEX.md` 署名为 `scripts/sync-doubao.mjs`
+- 版本递增到 2.0.2
+
 ## 2.0.1 — 2026-09-29
 
 ### Changed

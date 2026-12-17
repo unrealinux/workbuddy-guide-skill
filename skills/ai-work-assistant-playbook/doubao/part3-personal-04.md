@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [随意操作Excel，秒变数据分析大师](https://doubaowork.homes/#/p/02b8240c25b10b71) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [随意操作Excel，秒变数据分析大师](https://doubaowork.homes/#/p/02b8240c25b10b71) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 随意操作Excel，秒变数据分析大师
 

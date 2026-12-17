@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [一份材料，怎么让豆包工作接着做 Word、Excel 和 PPT](https://doubaowork.homes/#/p/bbbb9069ed2aba53) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [一份材料，怎么让豆包工作接着做 Word、Excel 和 PPT](https://doubaowork.homes/#/p/bbbb9069ed2aba53) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 一份材料，怎么让豆包工作接着做 Word、Excel 和 PPT
 

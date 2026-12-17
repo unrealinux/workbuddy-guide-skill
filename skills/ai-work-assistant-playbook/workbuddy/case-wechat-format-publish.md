@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/cases/submissions/wechat-format-publish/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/wechat-format-publish/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/cases/submissions/wechat-format-publish/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/wechat-format-publish/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 title: 用 WorkBuddy 公众号 Skill 一键排版并发布到微信公众号草稿箱
@@ -66,7 +66,7 @@ wechat-publisher 基于开源项目 [wenyan-cli](https://github.com/caol64/wenya
 帮我安装公众号排版 Skill：wechat-publisher
 **或者直接去技能搜索框搜索：wechat-publisher** 这个简单直接
 ```
-![skill安装](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/wechat-format-publish/assets/skill-install.png)
+![skill安装](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/wechat-format-publish/assets/skill-install.png)
 WorkBuddy 会从推荐市场中搜索并安装这个 Skill。安装完成后，可以确认一下 Skill 是否就位：
 
 ```text

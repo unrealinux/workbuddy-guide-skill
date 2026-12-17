@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 8 章 飞书办公实战：从接入到交付/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/bluebook/第一篇 使用手册：先把 WorkBuddy 用起来/第 8 章 飞书办公实战：从接入到交付/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 description: 在 WorkBuddy 中接入飞书连接器，通过 8 个办公场景学习群聊总结、知识库周报、外部群通知、会议预约、投放复盘、新人培训、GEO 整改和热点运营。
@@ -22,7 +22,7 @@ outline: [2, 3]
 
 打开 WorkBuddy，在左侧列表中找到「专家·技能·连接器」，入口如图 8-1 所示。
 
-![WorkBuddy 左侧的专家、技能与连接器入口](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/connector-entry.png)
+![WorkBuddy 左侧的专家、技能与连接器入口](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/connector-entry.png)
 
 图 8-1 连接器入口
 
@@ -30,7 +30,7 @@ outline: [2, 3]
 
 在连接器中找到「飞书」，点击右上角的「+」，如图 8-2 所示。
 
-![在连接器列表中添加飞书](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/feishu-connector.png)
+![在连接器列表中添加飞书](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/feishu-connector.png)
 
 图 8-2 添加飞书连接器
 
@@ -38,7 +38,7 @@ outline: [2, 3]
 
 页面会跳转到飞书开放平台，按照页面提示输入应用名称，然后点击「创建」，如图 8-3 所示。
 
-![在飞书开放平台创建应用](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/create-app.png)
+![在飞书开放平台创建应用](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/create-app.png)
 
 图 8-3 创建飞书应用
 
@@ -46,7 +46,7 @@ outline: [2, 3]
 
 点击「开通并授权」，按照页面提示完成授权，如图 8-4 所示。
 
-![飞书应用的权限授权页面](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/authorize-app.png)
+![飞书应用的权限授权页面](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/authorize-app.png)
 
 图 8-4 开通并授权应用
 
@@ -56,7 +56,7 @@ WorkBuddy 可访问的资源和可执行的操作，受到当前账号权限、�
 
 回到 WorkBuddy 对话框，点击左下角的「+」，找到连接器，打开飞书右侧的开关，如图 8-5 所示。
 
-![在 WorkBuddy 对话中启用飞书连接器](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/enable-connector.png)
+![在 WorkBuddy 对话中启用飞书连接器](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/enable-connector.png)
 
 图 8-5 启用飞书连接器
 
@@ -68,7 +68,7 @@ WorkBuddy 可访问的资源和可执行的操作，受到当前账号权限、�
 
 在目标群中收到消息，说明这条消息发送链路已跑通。我的测试结果如图 8-6 所示，其他资源的读取与写入仍需具备对应权限。
 
-![产品周会群收到 WorkBuddy 的测试通知](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/connection-test.png)
+![产品周会群收到 WorkBuddy 的测试通知](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/connection-test.png)
 
 图 8-6 群内收到测试通知
 
@@ -99,7 +99,7 @@ WorkBuddy 可访问的资源和可执行的操作，受到当前账号权限、�
 
 在这次实践中，它读取群聊后，把重点内容整理成了 HTML 文件。官方发了什么、用户在聊什么、反馈走向如何，都可以集中查看，效果如图 8-7 所示。
 
-![WorkBuddy 整理群聊重点消息的过程与 HTML 报告](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/chat-summary.gif)
+![WorkBuddy 整理群聊重点消息的过程与 HTML 报告](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/chat-summary.gif)
 
 图 8-7 群聊重点消息报告
 
@@ -113,7 +113,7 @@ WorkBuddy 可访问的资源和可执行的操作，受到当前账号权限、�
 
 生成的周报如图 8-8 所示。
 
-![从每日知识沉淀生成 AI 工作周报](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/weekly-report.gif)
+![从每日知识沉淀生成 AI 工作周报](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/weekly-report.gif)
 
 图 8-8 从知识库生成周报
 
@@ -125,13 +125,13 @@ WorkBuddy 可访问的资源和可执行的操作，受到当前账号权限、�
 
 完整周报被整理为飞书文档，如图 8-9 所示。
 
-![完整周报与飞书文档](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/weekly-report-doc.png)
+![完整周报与飞书文档](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/weekly-report-doc.png)
 
 图 8-9 保存完整周报
 
 WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-10 所示。
 
-![产品运营协作群中的周报卡片](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/weekly-report-card.png)
+![产品运营协作群中的周报卡片](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/weekly-report-card.png)
 
 图 8-10 向协作群发送周报卡片
 
@@ -147,37 +147,37 @@ WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-1
 
 在 WorkBuddy 中提交任务，如图 8-11 所示。
 
-![向 WorkBuddy 提交外部群通知任务](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-prompt.png)
+![向 WorkBuddy 提交外部群通知任务](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-prompt.png)
 
 图 8-11 外部群通知任务
 
 目标群如果是外部群，可能遇到机器人尚未入群或外部群能力未开通的提示。我的首次尝试如图 8-12 所示。
 
-![机器人尚未加入外部群时的失败提示](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-error.png)
+![机器人尚未加入外部群时的失败提示](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-error.png)
 
 图 8-12 检查外部群配置
 
 打开对应机器人的应用后台，点击「创建版本」，如图 8-13 所示。
 
-![飞书应用后台的创建版本入口](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/create-app-version.png)
+![飞书应用后台的创建版本入口](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/create-app-version.png)
 
 图 8-13 创建应用版本
 
 找到「对外共享」，勾选「允许机器人被添加到外部群中使用」，保存并按照飞书页面提示完成版本发布，如图 8-14 所示。截图中同时展示了外部用户单聊选项，群通知场景需要的是外部群能力。
 
-![飞书应用版本中的对外共享设置](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-sharing.png)
+![飞书应用版本中的对外共享设置](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-sharing.png)
 
 图 8-14 开通外部群能力
 
 完成配置后，告诉 WorkBuddy 配置已经完成。在本次实践中，它使用我的身份邀请机器人入群，再以机器人身份发送通知，执行结果如图 8-15 所示。该流程需要当前账号有相应的邀请权限。
 
-![机器人入群并发送通知的执行结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-result.png)
+![机器人入群并发送通知的执行结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-result.png)
 
 图 8-15 外部群通知执行结果
 
 随后可以在对应群聊中看到通知，如图 8-16 所示。
 
-![供应商对账群收到机器人通知](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-message.png)
+![供应商对账群收到机器人通知](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/external-group-message.png)
 
 图 8-16 外部群收到通知
 
@@ -200,25 +200,25 @@ WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-1
 
 发送需求后，WorkBuddy 会读取可访问的群聊和飞书日程，识别成员的空闲时段，如图 8-17 所示。
 
-![结合群聊与飞书日程选择会议时间](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-schedule.png)
+![结合群聊与飞书日程选择会议时间](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-schedule.png)
 
 图 8-17 选择会议时段
 
 如果还没有接入腾讯会议，它会提示通过授权链接连接相应的腾讯会议 CLI 能力。授权页面如图 8-18 所示。
 
-![腾讯会议 CLI 授权页面](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-authorization.png)
+![腾讯会议 CLI 授权页面](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-authorization.png)
 
 图 8-18 授权腾讯会议能力
 
 完成后，WorkBuddy 会汇报会议时间和链接，如图 8-19 所示。
 
-![WorkBuddy 汇报会议时间和链接](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-result.png)
+![WorkBuddy 汇报会议时间和链接](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-result.png)
 
 图 8-19 会议预约结果
 
 打开飞书，就能看到对应的会议通知，如图 8-20 所示。
 
-![飞书群中的会议通知](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-notice.png)
+![飞书群中的会议通知](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/meeting-notice.png)
 
 图 8-20 群内会议通知
 
@@ -236,7 +236,7 @@ WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-1
 
 在本次实践中，WorkBuddy 找到对应的多维表格，读取数据并完成分析，然后给出 4 个 PPT 方案。选定方案后，它继续在电脑上制作完整 PPT，过程见下面的视频。
 
-<video controls playsinline preload="metadata" aria-label="投放数据分析与复盘 PPT 制作演示" src="https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/campaign-review.mp4"></video>
+<video controls playsinline preload="metadata" aria-label="投放数据分析与复盘 PPT 制作演示" src="https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/campaign-review.mp4"></video>
 
 视频 8-1 投放复盘 PPT 制作过程
 
@@ -254,7 +254,7 @@ WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-1
 
 执行过程见下面的视频。
 
-<video controls playsinline preload="metadata" aria-label="根据运营手册生成新人学习路径演示" src="https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/onboarding-plan.mp4"></video>
+<video controls playsinline preload="metadata" aria-label="根据运营手册生成新人学习路径演示" src="https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/onboarding-plan.mp4"></video>
 
 视频 8-2 新人学习路径生成过程
 
@@ -264,7 +264,7 @@ WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-1
 
 我在 WorkBuddy 中发布的「品牌 GEO 可见度诊断师」，可以对品牌完成基建评估、AI 收录检查、竞品对标，并输出 AIVO 评分报告。专家入口如图 8-21 所示。
 
-![WorkBuddy 中的品牌 GEO 可见度诊断师](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-expert.png)
+![WorkBuddy 中的品牌 GEO 可见度诊断师](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-expert.png)
 
 图 8-21 品牌 GEO 可见度诊断师
 
@@ -282,31 +282,31 @@ WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-1
 
 诊断与后续协作的执行过程见下面的视频。
 
-<video controls playsinline preload="metadata" aria-label="GEO 诊断报告同步与整改任务创建演示" src="https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-workflow.mp4"></video>
+<video controls playsinline preload="metadata" aria-label="GEO 诊断报告同步与整改任务创建演示" src="https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-workflow.mp4"></video>
 
 视频 8-3 GEO 诊断与整改任务创建过程
 
 执行结束后，WorkBuddy 会把诊断结果同步到飞书，并建立整改任务表。群内结果如图 8-22 所示。
 
-![飞书群中的 GEO 诊断结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-report-message.png)
+![飞书群中的 GEO 诊断结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-report-message.png)
 
 图 8-22 同步 GEO 诊断结果
 
 打开任务表，可以看到任务编号、问题描述、问题类型、状态、建议负责人和修改建议，如图 8-23 所示。
 
-![飞书多维表格中的 GEO 整改任务](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-task-table.png)
+![飞书多维表格中的 GEO 整改任务](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-task-table.png)
 
 图 8-23 GEO 整改任务表
 
 它还会按照提示词创建检查日程，如图 8-24 所示。
 
-![GEO 整改检查日程](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-check-calendar.png)
+![GEO 整改检查日程](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-check-calendar.png)
 
 图 8-24 创建整改检查日程
 
 临近时间时，可以收到日历助手的提醒，如图 8-25 所示。
 
-![日历助手发送整改检查提醒](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-reminder.png)
+![日历助手发送整改检查提醒](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/geo-reminder.png)
 
 图 8-25 整改检查提醒
 
@@ -327,19 +327,19 @@ WorkBuddy 会找到对应群聊，再把周报卡片发出去，结果如图 8-1
 
 复盘过程和最终 PPT 如图 8-26 所示。这个场景需要同时具备热点获取技能、飞书连接器和本地 PPT 制作能力。
 
-![热点整理与周度复盘 PPT](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/trending-review.gif)
+![热点整理与周度复盘 PPT](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/trending-review.gif)
 
 图 8-26 热点周度复盘
 
 WorkBuddy 会把筛选后的热点写进多维表格，并补充借势角度、发布形式和时效等级，如图 8-27 所示。
 
-![飞书多维表格中的热点选题排期](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/trending-topic-table.png)
+![飞书多维表格中的热点选题排期](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/trending-topic-table.png)
 
 图 8-27 热点选题库
 
 复盘完成后，它还会把核心结论同步到指定群聊，如图 8-28 所示。
 
-![向内容组发送热点复盘核心结论](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/trending-review-message.png)
+![向内容组发送热点复盘核心结论](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%B8%80%E7%AF%87%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%EF%BC%9A%E5%85%88%E6%8A%8A%20WorkBuddy%20%E7%94%A8%E8%B5%B7%E6%9D%A5/%E7%AC%AC%208%20%E7%AB%A0%20%E9%A3%9E%E4%B9%A6%E5%8A%9E%E5%85%AC%E5%AE%9E%E6%88%98%EF%BC%9A%E4%BB%8E%E6%8E%A5%E5%85%A5%E5%88%B0%E4%BA%A4%E4%BB%98/assets/trending-review-message.png)
 
 图 8-28 向团队同步复盘结果
 

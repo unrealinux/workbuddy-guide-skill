@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [主界面、任务和项目，一张图讲明白](https://doubaowork.homes/#/p/37c2103b62cbb220) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [主界面、任务和项目，一张图讲明白](https://doubaowork.homes/#/p/37c2103b62cbb220) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 主界面、任务和项目，一张图讲明白
 

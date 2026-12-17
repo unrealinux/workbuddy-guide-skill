@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 13 章 远程控制你的电脑，不用发愁不在电脑前/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/bluebook/第二篇 案例篇：从一项任务到一支 AI 团队/第 13 章 远程控制你的电脑，不用发愁不在电脑前/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 # 第 14 章 远程控制你的电脑，不用发愁不在电脑前
 
@@ -8,7 +8,7 @@
 
 ## 小程序远程控制电脑
 
-![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/001_26MfTlZV_KWt4b43Mbo.jpg)
+![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/001_26MfTlZV_KWt4b43Mbo.jpg)
 
 传统远程办公通常有两种方式：一种是把电脑屏幕投到手机上，自己点鼠标；另一种是把文件先传到云端，再在手机上处理。
 
@@ -29,7 +29,7 @@ WorkBuddy 的远程方式介于二者之间：用户不直接操控鼠标，而�
 
 这个判断会直接影响它能否读取电脑文件、是否需要电脑在线，以及数据是否适合进入云端环境。
 
-![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/002_workbuddy-local-cloud-mode_CsMMbNpDWo.jpg)
+![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/002_workbuddy-local-cloud-mode_CsMMbNpDWo.jpg)
 
 | 判断问题 | 云端模式 | 本机模式 |
 |-|-|-|
@@ -61,7 +61,7 @@ WorkBuddy 的远程方式介于二者之间：用户不直接操控鼠标，而�
 你帮我看一下，我电脑上在我这个local long GPT里边有一个关于xx公司的一些PPT，然后你整理一下内容发给我。
 ```
 
-![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/003_workbuddy-remote-ppt-search_TKo1bTVF0o.jpg)
+![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/003_workbuddy-remote-ppt-search_TKo1bTVF0o.jpg)
 
 
 
@@ -69,7 +69,7 @@ WorkBuddy 的远程方式介于二者之间：用户不直接操控鼠标，而�
 
 很多任务不是从电脑文件夹开始，而是从微信聊天里突然冒出来：客户发来一个合同 PDF，朋友发来一张票据照片，同事丢来一个 Excel，供应商转来一个压缩包。传统流程是先下载到手机，再传电脑，再找目录，再打开软件。小程序更适合把“微信上下文里的文件”直接变成 WorkBuddy 的输入。
 
-![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/004_p8IJTS7o_AFVJb6OkJo.jpg)
+![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/004_p8IJTS7o_AFVJb6OkJo.jpg)
 
 
 
@@ -90,10 +90,10 @@ WorkBuddy 的远程方式介于二者之间：用户不直接操控鼠标，而�
 请启动这个批量处理任务，并把手机端当作进度看板。
 ```
 
-![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/005_workbuddy-remote-task-execute_Aw3vbvuLho.jpg)
+![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/005_workbuddy-remote-task-execute_Aw3vbvuLho.jpg)
 
 ```Plain Text
 你控制摄像头拍张照片，描述一下电脑前面的画面
 ```
 
-![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/006_image_GvG6bCfUyo.png)
+![](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/bluebook/%E7%AC%AC%E4%BA%8C%E7%AF%87%20%E6%A1%88%E4%BE%8B%E7%AF%87%EF%BC%9A%E4%BB%8E%E4%B8%80%E9%A1%B9%E4%BB%BB%E5%8A%A1%E5%88%B0%E4%B8%80%E6%94%AF%20AI%20%E5%9B%A2%E9%98%9F/%E7%AC%AC%2013%20%E7%AB%A0%20%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6%E4%BD%A0%E7%9A%84%E7%94%B5%E8%84%91%EF%BC%8C%E4%B8%8D%E7%94%A8%E5%8F%91%E6%84%81%E4%B8%8D%E5%9C%A8%E7%94%B5%E8%84%91%E5%89%8D/assets/006_image_GvG6bCfUyo.png)

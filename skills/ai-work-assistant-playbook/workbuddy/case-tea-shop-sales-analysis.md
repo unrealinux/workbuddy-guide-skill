@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 上游: [`docs/cases/submissions/tea-shop-sales-analysis/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/tea-shop-sales-analysis/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `e510a2c8`
+> 上游: [`docs/cases/submissions/tea-shop-sales-analysis/index.md`](https://github.com/AlephAITech/WorkBuddyGuide/blob/main/docs/cases/submissions/tea-shop-sales-analysis/index.md) · 站点: [https://workbuddy.homes](https://workbuddy.homes/) · 同步自 commit `b55ef40a`
 
 ---
 title: 用 WorkBuddy 清洗 119 份门店 Excel 并生成可交互运营看板
@@ -23,7 +23,7 @@ tags:
 
 # 用 WorkBuddy 清洗 119 份门店 Excel 并生成可交互运营看板
 
-![案例封面：门店运营分析看板](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/tea-shop-sales-analysis/assets/cover.jpg)
+![案例封面：门店运营分析看板](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/tea-shop-sales-analysis/assets/cover.jpg)
 
 ## 场景描述
 
@@ -35,7 +35,7 @@ tags:
 - **金额字段有噪声**：混入 ￥/CNY/RMB/元、千分位逗号，还有「待补录」「--」等缺失标记和负数退货
 - **同一门店分散在多个文件**：例如北京三里屯店的数据散落在 6 个文件里
 
-![总部实际收到的门店 Excel：列名、格式、币种单位五花八门](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/tea-shop-sales-analysis/assets/mess-data.jpg)
+![总部实际收到的门店 Excel：列名、格式、币种单位五花八门](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/tea-shop-sales-analysis/assets/mess-data.jpg)
 
 手工合并和清洗这类数据通常需要 6-7 小时，且容易出错。这个案例演示如何把工作一次性交给 WorkBuddy，并拿到可以直接汇报的交付物。
 
@@ -134,17 +134,17 @@ tags:
 
 **Excel 分析报告**：8 个 Sheet（封面指标卡 / 区域汇总 / 城市汇总 / TOP10 门店 / 品类占比 / 月度趋势 / 洞察与策略建议 / 数据说明与假设），165 个活公式，recalc 校验 0 错误。核心发现：华南（28.8%）与华东（28.7%）双龙头合计过半；TOP10 门店占全盘 38.7%；水果/鲜果茶品类占 20.0%。
 
-![Excel 分析报告](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/tea-shop-sales-analysis/assets/report-xlsx.jpg)
+![Excel 分析报告](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/tea-shop-sales-analysis/assets/report-xlsx.jpg)
 
 **HTML 驾驶舱**：深绿品牌色 + 金点缀的咨询所风格，KPI 卡、5 张图表、门店明细表全部全局联动；趋势图支持拖拽选月。聚合数值经 node 脚本多场景模拟校验，与 Excel 报告完全一致。
 
-![HTML 驾驶舱：全局联动的交互看板](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/tea-shop-sales-analysis/assets/cover.jpg)
+![HTML 驾驶舱：全局联动的交互看板](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/tea-shop-sales-analysis/assets/cover.jpg)
 
 **执行过程**：WorkBuddy 接到任务指令后开始执行（左图）；清洗完成后，它会先汇报发现了哪些脏数据问题、做了哪些处理假设，由人确认口径后再继续（右图）。
 
-![在 WorkBuddy 中下达任务指令](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/tea-shop-sales-analysis/assets/workbuddy-task.jpg)
+![在 WorkBuddy 中下达任务指令](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/tea-shop-sales-analysis/assets/workbuddy-task.jpg)
 
-![WorkBuddy 汇报发现的脏数据问题与处理结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@e510a2c89114efef2c3031d86ac9c31b36ff8b80/docs/cases/submissions/tea-shop-sales-analysis/assets/workbuddy-cleaning.jpg)
+![WorkBuddy 汇报发现的脏数据问题与处理结果](https://cdn.jsdelivr.net/gh/AlephAITech/WorkBuddyGuide@b55ef40a1587e148161fcaa2c51afe09594cf2c7/docs/cases/submissions/tea-shop-sales-analysis/assets/workbuddy-cleaning.jpg)
 
 ## 验收标准
 

@@ -1,6 +1,6 @@
 <!-- 由 scripts/sync.mjs 自动生成，请勿手改；改上游或改脚本。 -->
 
-> 在线: [用一个精美的个人网站包装你自己](https://doubaowork.homes/#/p/32d1215d7937aa5b) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `a7f87fe4`
+> 在线: [用一个精美的个人网站包装你自己](https://doubaowork.homes/#/p/32d1215d7937aa5b) · 上游: [`site/content/site-content.json`](https://github.com/AlephAITech/DoubaoWorkGuide/blob/main/site/content/site-content.json) · 同步自 `af6870fa`
 
 # 用一个精美的个人网站包装你自己
 

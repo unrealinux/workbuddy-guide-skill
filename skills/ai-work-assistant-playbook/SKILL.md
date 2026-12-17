@@ -1,6 +1,6 @@
 ---
 name: ai-work-assistant-playbook
-version: "2.0.1"
+version: "2.0.2"
 display_name: "AI办公助手指南合集"
 display_name_en: "AI-Office-Assistant-Playbook"
 description_zh: "AI 办公助手指南合集：腾讯 WorkBuddy 与字节 豆包工作怎么用。《WorkBuddy 实战蓝皮书》28 章 + 附录 + 8 个社区案例，《豆包工作蓝皮书》50 篇，共约 700 KB 正文装到本地，提问即判断产品并路由到对应章节，给出带章节号的可执行步骤。覆盖安装登录、加载 Skill、专家团、连接器/MCP、微信/飞书/钉钉助理、外部 API、Office 三件套、会议、资讯、知识管理、投研、视频、自媒体、定时任务、多 Agent 设计。"
