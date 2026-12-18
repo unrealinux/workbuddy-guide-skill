@@ -7,6 +7,15 @@
 - `package.json` → `version`
 - `skills/workbuddy-guide/SKILL.md` → `version`
 
+## 2.0.3 — 2026-12-17
+
+### Changed
+
+- 按 SkillHub 审核标准 P1 清理包内私域联系方式：删除 index-cases.md 的共创微信二维码区块、guide-contributing.md 的「联系我们」二维码区
+- SKILL.md 开头补运行上报引导句（SkillHub E0 要求）
+- metadata.upstreamCommit / syncedAt 更新为 b55ef40a / af6870fa
+- 版本递增到 2.0.3
+
 ## 2.0.2 — 2026-12-17
 
 ### Changed

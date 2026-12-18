@@ -34,25 +34,6 @@ pageClass: community-cases-page
   <a class="case-intro-button" href="/bluebook/">阅读蓝皮书</a>
 </div>
 
-<section class="case-co-create" aria-labelledby="case-co-create-title">
-  <div class="case-co-create__copy">
-    <p class="case-co-create__label">CONTRIBUTOR COMMUNITY</p>
-    <h2 id="case-co-create-title">提交 PR 后，加入 WorkBuddy 共创群</h2>
-    <p>如果你正在准备或已经提交 Case PR，欢迎添加微信。我们会邀请你进入 WorkBuddy 共创群，一起讨论案例结构、复现过程、审核建议和蓝皮书后续选题。</p>
-    <strong>添加微信时，请备注：workbuddy共创</strong>
-    <ul>
-      <li>交流 Case 选题，避免重复提交。</li>
-      <li>讨论 Skill、操作步骤和结果证明。</li>
-      <li>获取 PR 审核和内容完善建议。</li>
-      <li>参与经典 Case 进入蓝皮书正文的共创。</li>
-    </ul>
-  </div>
-  <a class="case-co-create__qr" href="/cases/workbuddy-co-create-wechat.png" target="_blank" rel="noreferrer" aria-label="查看 WorkBuddy 共创联系人微信二维码大图">
-    <img src="https://workbuddy.homes/cases/workbuddy-co-create-wechat.png" alt="刘聪NLP 微信二维码，添加时备注 workbuddy共创" loading="lazy">
-    <span>扫码添加微信 · 备注“workbuddy共创”</span>
-  </a>
-</section>
-
 <div class="case-editor-note">
   <strong>从社区案例到蓝皮书正文</strong>
   <p>我们会持续观察案例的可复现性、代表性和读者反馈。通过二次验证的经典任务，将在保留原作者署名的前提下进入蓝皮书正式章节。</p>

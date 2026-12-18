@@ -1,0 +1,21 @@
+{
+  "code": "workbuddy-guide",
+  "version": "2.0.3",
+  "type": "skill",
+  "source": "生财 SkillHub",
+  "url": "https://scys.com/skillhub/skills/skl_workbuddy-guide",
+  "displayName": "WorkBuddy使用指南",
+  "description": "查 WorkBuddy 或豆包工作怎么用：先定位产品，再从本地蓝皮书路由到对应章节，给出带章节号的可执行步骤。",
+  "examplePrompts": [
+    "WorkBuddy 里怎么装并加载一个 Skill？",
+    "豆包工作怎么建定时任务才不会失败？",
+    "WorkBuddy 做 Word、Excel、PPT 办公三件套的具体步骤是什么？",
+    "豆包工作和 WorkBuddy 有什么区别，我该用哪个？"
+  ],
+  "itCanHelpYou": [
+    "回答 WorkBuddy 怎么用，并标出蓝皮书章节与文件路径",
+    "回答豆包工作怎么用，附 31 个实战场景的做法",
+    "对比两个产品，帮你选更适合的那个"
+  ],
+  "dependsOn": []
+}
